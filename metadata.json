@@ -1,0 +1,6 @@
+{
+  "name": "The Secure Hub",
+  "description": "The Secure Hub - AI-powered secure document classification, quality checking, and data extraction tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
